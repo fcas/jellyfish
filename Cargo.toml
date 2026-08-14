@@ -1,10 +1,10 @@
 [package]
 name = "jellyfish"
-version = "1.0.3"
+version = "1.2.1"
 edition = "2021"
 description = "Approximate and phonetic matching of strings."
-authors = ["James Turk <dev@jamesturk.net>"]
-repository = "https://github.com/jamesturk/jellyfish/"
+authors = ["james turk <dev@jpt.sh>"]
+repository = "https://codeberg.org/jpt/jellyfish/"
 license = "MIT"
 readme = "README.md"
 
@@ -15,11 +15,12 @@ name = "jellyfish"
 crate-type = ["cdylib"]
 
 [dependencies]
-pyo3 = "0.20.0"
+pyo3 = { version = "0.26.0", features = ['generate-import-lib'] }
 unicode-segmentation = "^1.6.0"
 unicode-normalization = "^0.1"
-smallvec = "1.10.0"
-ahash = "0.8.3"
+smallvec = "^1.13"
+ahash = "^0.8"
+num-traits = "0.2.19"
 
 [dev-dependencies]
 csv = "1.1"

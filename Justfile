@@ -6,12 +6,12 @@ test: pytest
     cargo test
 
 deploy-docs:
-    . .venv/bin/activate
-    mkdocs gh-deploy
+    .venv/bin/mkdocs build
+    trifold publish
 
 venv:
     rm -rf .venv
-    python3 -m venv .venv
+    uv run python -m venv .venv
     . .venv/bin/activate
     .venv/bin/pip install wheel pytest mkdocs-material
     .venv/bin/pip install jupyter pandas seaborn
