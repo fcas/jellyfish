@@ -16,7 +16,6 @@ _build/
 wheelhouse/
 site/
 target/
-Cargo.lock
 .venv
 
 # Local Netlify folder
